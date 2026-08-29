@@ -1,5 +1,32 @@
 <!doctype html>
 <html lang="en">
-  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta http-equiv="refresh" content="0; url=./" /><title>LAVA</title></head>
-  <body><p>Returning to <a href="./">LAVA</a>…</p></body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lux Verify is the evidence-first application assurance workspace from Lux Automaton, powered by the LAVA Standard."
+    />
+    <meta name="theme-color" content="#06111f" />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('lux-verify-color-theme')
+        const theme = savedTheme === 'light' || savedTheme === 'dark'
+          ? savedTheme
+          : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+        document.documentElement.dataset.theme = theme
+        document.documentElement.style.colorScheme = theme
+      } catch {
+        document.documentElement.dataset.theme = 'dark'
+      }
+    </script>
+    <link rel="icon" type="image/png" href="/Lava/lux-verify-icon.png" />
+    <link rel="apple-touch-icon" href="/Lava/lux-verify-icon.png" />
+    <title>Lux Verify — AI App Audit &amp; Assurance OS</title>
+    <script type="module" crossorigin src="/Lava/assets/index-iUtFegFr.js"></script>
+    <link rel="stylesheet" crossorigin href="/Lava/assets/index-Ilekvrig.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>

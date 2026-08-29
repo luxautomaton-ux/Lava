@@ -1,7 +1,7 @@
-# LAVA — public website
+# LAVA — public application
 
-This repository contains the deliberately limited, static public website for LAVA (Lux Application Verification & Assurance).
+This repository contains the compiled public LAVA application, generated from the private source repository:
 
-The application source, scanner, audit records, and private product documentation are kept in the private [LAVA-App repository](https://github.com/luxautomaton-ux/LAVA-App). This public repository is marketing-only and contains no customer data, credentials, API routes, persistence, or private application bundle.
+https://github.com/luxautomaton-ux/LAVA-App
 
-Hosted at: https://luxautomaton-ux.github.io/Lava/
+The browser-local app does not include a server, customer database, provider credentials, or live integrations. Audit records remain local to the browser session.
